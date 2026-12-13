@@ -1,0 +1,23 @@
+{
+  "name": "melaka-heritage-3d",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "description": "An interactive Three.js walking tour of Dutch Square and Jonker Street, Melaka.",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "lucide": "^1.91.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "typescript": "5.9",
+    "vite": "^7.3.8"
+  },
+  "type": "module",
+  "private": true
+}
